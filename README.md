@@ -97,7 +97,7 @@ This will start a production build on the port in the `production.env` file (por
 ## Setting up ngrok
 ### 1. [Install and configure ngrok for your machine.](https://ngrok.com/docs/getting-started/)
 ### 2. Start ngrok
-Run the following command to create a public accessible tunnel to your localhost:
+Run the following command to create a publicly accessible tunnel to your localhost:
 
 ```bash
 ngrok http <PORT>
@@ -140,7 +140,7 @@ Replace `<PROXY_BASE_URL>` in your manifest file with the ngrok forwarding addre
 Log in with your Docusign developer credentials and create a new app.
 
 ### 3. Upload your manifest and create the data IO app
-To [create your extension app](https://developers.docusign.com/extension-apps/build-an-extension-app/create/), open the [Developer Console](https://devconsole.docusign.com/apps) and select **+New App.** In the app manifest editor that opens, upload your manifest file or paste into the editor itself; then select Validate. Once the editor validates your manifest, select **Create App.** 
+To [create your extension app](https://developers.docusign.com/extension-apps/build-an-extension-app/create/), open the [Developer Console](https://devconsole.docusign.com/apps) and select **+New App.** In the app manifest editor that opens, upload your manifest file or paste it into the editor itself; then select Validate. Once the editor validates your manifest, select **Create App.** 
 
 ### 4. Test the extension app
 This reference implementation uses mock data to simulate how data can be verified against a database. [Test your extension](https://developers.docusign.com/extension-apps/build-an-extension-app/test/) using the sample data in [fileDB.ts](https://github.com/docusign/extension-app-data-io-reference-implementation/blob/main/src/db/fileDB.ts). Extension app tests include [integration tests](https://developers.docusign.com/extension-apps/build-an-extension-app/test/integration-tests/) (connection tests and extension tests), [functional tests](https://developers.docusign.com/extension-apps/build-an-extension-app/test/functional-tests/), and [App Center preview](https://developers.docusign.com/extension-apps/build-an-extension-app/test/app-center-preview/). 
@@ -189,7 +189,7 @@ Open the SearchRecords test and create a new query based on the `Account.json` f
 - The `data` array from the CreateRecord query maps to the `attributesToSelect` array; in this case, `Name`.
 - The `name` property of the `leftOperand` object should be the value of `Name`; in this case, `Test Account`.
 - The `operator` value should be `EQUALS`.
-- The `name` property of the `rightOperand` object should be the same as what's in `attributesToSelect` array; in this case, `Name`.
+- The `name` property of the `rightOperand` object should be the same as what's in the `attributesToSelect` array; in this case, `Name`.
 
 The query below has been updated based on the directions above. You can copy and paste this into the SearchRecords test input box.
 
