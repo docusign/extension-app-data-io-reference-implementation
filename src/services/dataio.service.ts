@@ -118,7 +118,7 @@ const generateErrorResponse = (message: string, code: string): ErrorResponse => 
 
 /**
  * Concerto model manager setup using CTO file.
- * Model manager allowes users to load in CTO files and use Concerto model features directly in code.
+ * Model manager allows users to load in CTO files and use Concerto model features directly in code.
  */
 const MODEL_MANAGER: ModelManager = ModelManagerUtil.createModelManagerFromCTO();
 const CONCEPTS: ConceptDeclaration[] = MODEL_MANAGER.getModelFile("org.example@1.0.0").getConceptDeclarations();

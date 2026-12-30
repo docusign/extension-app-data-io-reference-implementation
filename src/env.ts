@@ -1,5 +1,5 @@
 /**
- * Environments variables declared here.
+ * Environment variables declared here.
  */
 
 /* eslint-disable node/no-process-env */

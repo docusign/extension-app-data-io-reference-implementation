@@ -82,7 +82,7 @@ export type SearchRecordsBody = {
   query: IQuery;
   
   /**
-   * The query to execute as the search criteria
+   * The pagination parameters for the search request
    */
   pagination: SearchRecordsPagination
 };
